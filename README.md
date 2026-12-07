@@ -77,6 +77,6 @@ npm run bench -- --out results/raw/2026-11-18-headless-main
 npm run bench -- --out results/raw/2026-11-18-headed-dom --renderers dom --vehicles 2000,5000,10000 --intervals 1000,5000 --repetitions 5 --headed
 ```
 
-## License and credits
+## Credits
 
-The code is released under the MIT License (see `LICENSE`). The simulated vehicles follow routes computed with OSRM on road data from OpenStreetMap, © OpenStreetMap contributors, available under the [ODbL](https://www.openstreetmap.org/copyright).
+The simulated vehicles follow routes computed with OSRM on road data from OpenStreetMap, © OpenStreetMap contributors, available under the ODbL, see https://www.openstreetmap.org/copyright.
